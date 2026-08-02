@@ -92,9 +92,4 @@ pairwise_df[...]     # intended DataFrame created immediately above
 This correction enables the intended Bonferroni-adjustment code to execute and
 does not change the specified analysis.
 
-## Data ethics
 
-Before depositing data or excerpts publicly, ensure that the repository does
-not contain usernames, identifying metadata, or text that could expose Reddit
-users. Follow the data-sharing conditions and ethical safeguards described in
-the associated manuscript.
